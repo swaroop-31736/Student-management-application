@@ -1,0 +1,5 @@
+com\edupulse\student\model\Student.class
+com\edupulse\student\controller\StudentController.class
+com\edupulse\student\StudentServiceApplication.class
+com\edupulse\student\config\DataInitializer.class
+com\edupulse\student\repository\StudentRepository.class

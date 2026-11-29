@@ -1,0 +1,12 @@
+com\edupulse\result\config\DataInitializer.class
+com\edupulse\result\repository\AcademicRecordRepository.class
+com\edupulse\result\dto\AttendanceSummaryDto.class
+com\edupulse\result\client\AttendanceClient.class
+com\edupulse\result\client\StudentClient.class
+com\edupulse\result\dto\StudentDto.class
+com\edupulse\result\dto\TranscriptDto.class
+com\edupulse\result\dto\ComprehensiveStudentReportDto.class
+com\edupulse\result\model\AcademicRecord.class
+com\edupulse\result\ResultServiceApplication.class
+com\edupulse\result\controller\ResultController.class
+com\edupulse\result\dto\SemesterTranscriptDto.class

@@ -1,0 +1,12 @@
+C:\Users\thigu\Downloads\SOA PROJECT\swaroop\auth-service\src\main\java\com\edupulse\auth\AuthServiceApplication.java
+C:\Users\thigu\Downloads\SOA PROJECT\swaroop\auth-service\src\main\java\com\edupulse\auth\config\DataInitializer.java
+C:\Users\thigu\Downloads\SOA PROJECT\swaroop\auth-service\src\main\java\com\edupulse\auth\config\SecurityConfig.java
+C:\Users\thigu\Downloads\SOA PROJECT\swaroop\auth-service\src\main\java\com\edupulse\auth\controller\AuthController.java
+C:\Users\thigu\Downloads\SOA PROJECT\swaroop\auth-service\src\main\java\com\edupulse\auth\dto\AuthRequest.java
+C:\Users\thigu\Downloads\SOA PROJECT\swaroop\auth-service\src\main\java\com\edupulse\auth\dto\AuthResponse.java
+C:\Users\thigu\Downloads\SOA PROJECT\swaroop\auth-service\src\main\java\com\edupulse\auth\dto\RegisterRequest.java
+C:\Users\thigu\Downloads\SOA PROJECT\swaroop\auth-service\src\main\java\com\edupulse\auth\model\Role.java
+C:\Users\thigu\Downloads\SOA PROJECT\swaroop\auth-service\src\main\java\com\edupulse\auth\model\User.java
+C:\Users\thigu\Downloads\SOA PROJECT\swaroop\auth-service\src\main\java\com\edupulse\auth\repository\UserRepository.java
+C:\Users\thigu\Downloads\SOA PROJECT\swaroop\auth-service\src\main\java\com\edupulse\auth\security\JwtAuthenticationFilter.java
+C:\Users\thigu\Downloads\SOA PROJECT\swaroop\auth-service\src\main\java\com\edupulse\auth\security\JwtTokenProvider.java
